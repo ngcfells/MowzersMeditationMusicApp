@@ -23,11 +23,10 @@ Settings > Apps > Mowzer’s Meditation Music > Battery and choose **Unrestricte
 - **− 1 +** is how many times a track plays before the next one.
 - Uncheck a track to leave it out.
 - **Volume** at the top is for everything. The loudspeaker on a track makes that one softer or louder.
-- The music keeps playing with the screen off or in another app. The **x** at the top stops it and closes the app.
+- The music keeps playing with the screen off or in another app. The **arrow** at the top puts the app away and the music plays on; the **x** stops it and closes the app.
 - Leave the page alone for 15 seconds and a cat comes by.
-- At the bottom you can choose between two icons for your home screen.
 
-To update, download the app again and install it over the old one. Your settings stay.
+To update, tap the three lines at the top left and choose **Check for updates**, or download the app again here. Install it over the old one: your settings stay.
 
 ## License
 
@@ -35,5 +34,7 @@ Music, artwork, text and code © 2026 Mountain Mowzer, licensed under [CC BY-NC-
 credit to Mowzer’s Meditation Music and a link to https://mountainmowzer.com.
 
 **For commercial use, contact us through https://mountainmowzer.com** for a license. See [NOTICE](NOTICE) and [LICENSE](LICENSE).
+
+The exit icon is "Cross mark" by Lorc, from [game-icons.net](https://game-icons.net), under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); only its color was changed.
 
 The music was made with ACE Music V1 Flash, an AI music model.

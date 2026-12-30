@@ -11,6 +11,9 @@ To use them, credit Mowzer’s Meditation Music and link to https://mountainmowz
 Commercial use needs a license of its own from us, for a fee or a share of the
 revenue. Contact us through https://mountainmowzer.com.
 
+The exit icon is not ours: "Cross mark" by Lorc, from https://game-icons.net, licensed under
+CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. Only its color was changed.
+
 Libraries that the app is built with keep their own licenses. Jetpack Compose,
 AndroidX, Media3, Kotlin and Reorderable: Apache License 2.0,
 https://www.apache.org/licenses/LICENSE-2.0
