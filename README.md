@@ -1,0 +1,39 @@
+# Mowzer’s Meditation Music
+
+Quiet instrumental music to fall asleep to, for Android phones. Twenty pieces, about an hour in all: guitar, piano, French horns, cello, flute, saxophones, strings and more. No vocals, no
+sudden sounds.
+
+## [Download the app](https://github.com/ngcfells/MowzersMeditationMusicApp/releases/latest/download/MowzersMeditationMusic.apk)
+
+About 230 MB, so Wi-Fi is best. You need Android 9 or newer. No account, no ads. The music is in the app, so it plays without internet.
+
+**To install:**
+
+1. Open this page on the phone and tap **Download the app** above. If the browser warns about this type of file, choose to keep it.
+2. Open the downloaded file. Android asks whether your browser may install apps: tap **Settings**, turn it on, and go back.
+3. Tap **Install**. If Google Play Protect says that it does not know the app, you can let it scan the app, then install.
+
+**On a Samsung Galaxy:** if installing is blocked, look in Settings > Security and privacy > Auto Blocker and turn it off while you install. If the music ever stops during the night, open
+Settings > Apps > Mowzer’s Meditation Music > Battery and choose **Unrestricted**.
+
+## How it works
+
+- Tap a track to play or pause it. After the last track, the list starts again.
+- Drag the dots on the left to change the order.
+- **− 1 +** is how many times a track plays before the next one.
+- Uncheck a track to leave it out.
+- **Volume** at the top is for everything. The loudspeaker on a track makes that one softer or louder.
+- The music keeps playing with the screen off or in another app. The **x** at the top stops it and closes the app.
+- Leave the page alone for 15 seconds and a cat comes by.
+- At the bottom you can choose between two icons for your home screen.
+
+To update, download the app again and install it over the old one. Your settings stay.
+
+## License
+
+Music, artwork, text and code © 2026 Mountain Mowzer, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): share and adapt them for free, not commercially, with
+credit to Mowzer’s Meditation Music and a link to https://mountainmowzer.com.
+
+**For commercial use, contact us through https://mountainmowzer.com** for a license. See [NOTICE](NOTICE) and [LICENSE](LICENSE).
+
+The music was made with ACE Music V1 Flash, an AI music model.

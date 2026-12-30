@@ -1,0 +1,16 @@
+Mowzer’s Meditation Music
+Copyright © 2026 Mountain Mowzer
+
+The original music, artwork, text and code in this project are licensed under the
+Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
+The full license text is in the LICENSE file:
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+To use them, credit Mowzer’s Meditation Music and link to https://mountainmowzer.com.
+
+Commercial use needs a license of its own from us, for a fee or a share of the
+revenue. Contact us through https://mountainmowzer.com.
+
+Libraries that the app is built with keep their own licenses. Jetpack Compose,
+AndroidX, Media3, Kotlin and Reorderable: Apache License 2.0,
+https://www.apache.org/licenses/LICENSE-2.0
