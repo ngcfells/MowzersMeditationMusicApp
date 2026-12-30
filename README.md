@@ -1,11 +1,11 @@
 # Mowzer’s Meditation Music
 
-Quiet instrumental music to fall asleep to, for Android phones. Twenty pieces, about an hour in all: guitar, piano, French horns, cello, flute, saxophones, strings and more. No vocals, no
+Quiet instrumental music to fall asleep to, for Android phones. Twenty-seven pieces, almost an hour and a half in all: guitar, piano, French horns, cellos, clarinets, flute, saxophones, strings and more. No vocals, no
 sudden sounds.
 
 ## [Download the app](https://github.com/ngcfells/MowzersMeditationMusicApp/releases/latest/download/MowzersMeditationMusic.apk)
 
-About 230 MB, so Wi-Fi is best. You need Android 9 or newer. No account, no ads. The music is in the app, so it plays without internet.
+About 330 MB, so Wi-Fi is best. You need Android 9 or newer. No account, no ads. The music is in the app, so it plays without internet.
 
 **To install:**
 
