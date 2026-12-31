@@ -30,7 +30,7 @@ Settings > Apps > Mowzer’s Meditation Music > Battery and choose **Unrestricte
 
 ## License
 
-Music, artwork, text and code © 2026 Mountain Mowzer, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): share and adapt them for free, not commercially, with
+Music, artwork, text and code © 2026 Chris Fells, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): share and adapt them for free, not commercially, with
 credit to Mowzer’s Meditation Music and a link to https://mountainmowzer.com.
 
 **For commercial use, contact us through https://mountainmowzer.com** for a license. See [NOTICE](NOTICE) and [LICENSE](LICENSE).
