@@ -24,7 +24,8 @@ Settings > Apps > Mowzer’s Meditation Music > Battery and choose **Unrestricte
 - Uncheck a track to leave it out.
 - **Volume** at the top is for everything. The loudspeaker on a track makes that one softer or louder.
 - The music keeps playing with the screen off or in another app. The **arrow** at the top puts the app away and the music plays on; the **x** stops it and closes the app.
-- Leave the page alone for 15 seconds and a cat comes by.
+- Leave the page alone for 30 seconds and a cat comes by.
+- **Take a tour** in the menu explains the buttons.
 
 **Updates:** since version 1.2 the app looks for a newer version by itself, once a day at most, and shows **Update ready** at the top. Tap that to download and install it; the first time, Android asks you to allow it. From version 1.0 or 1.1, download the app here once more and install it over the old one. Your settings stay.
 

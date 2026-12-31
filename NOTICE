@@ -15,5 +15,5 @@ The exit icon is not ours: "Cross mark" by Lorc, from https://game-icons.net, li
 CC BY 3.0, https://creativecommons.org/licenses/by/3.0/. Only its color was changed.
 
 Libraries that the app is built with keep their own licenses. Jetpack Compose,
-AndroidX, Media3, Kotlin and Reorderable: Apache License 2.0,
+AndroidX, Media3 and Kotlin: Apache License 2.0,
 https://www.apache.org/licenses/LICENSE-2.0
