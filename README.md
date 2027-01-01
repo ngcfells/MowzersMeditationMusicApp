@@ -5,7 +5,7 @@ sudden sounds.
 
 ## [Download the app](https://github.com/ngcfells/MowzersMeditationMusicApp/releases/latest/download/MowzersMeditationMusic.apk)
 
-A small download, about 4 MB. You need Android 9 or newer. No account, no ads. In the app, listen to the tracks and download the ones that you want, or all of them (350 MB, so Wi-Fi is best). Downloaded tracks play without internet.
+A small download, about 17 MB, with one track in it: Mowzer’s Bedtime. You need Android 9 or newer. No account, no ads. In the app, listen to the other tracks and download the ones that you want, or all of them (350 MB, so Wi-Fi is best). Downloaded tracks play without internet.
 
 **To install:**
 
@@ -18,12 +18,12 @@ Settings > Apps > Mowzer’s Meditation Music > Battery and choose **Unrestricte
 
 ## How it works
 
-- Under **More music** are the tracks that are not on your phone yet. Tap one to listen to it, and tap its arrow to download it. **Download all** gets the rest.
+- Under **More music** are the tracks that are not on your phone yet. Tap one to listen to it, and tap its arrow to download it; it joins the end of your list. **Download all** gets the rest.
 - The buttons at the top are previous track, play or pause, and next track.
 - Tap a track to play or pause it. After the last track, the list starts again.
 - Drag the dots on the left to change the order.
 - **− 1 +** is how many times a track plays before the next one.
-- Uncheck a track to leave it out. The small **x** beside the checkbox takes a track off your phone, after asking; you can download it again.
+- Uncheck a track to leave it out. Hold the small **x** beside the checkbox for 2 seconds to take a track off your phone. The app asks first, and at least one track always stays; you can download it again.
 - **Volume** at the top is for everything. The loudspeaker on a track makes that one softer or louder.
 - The music keeps playing with the screen off or in another app. The **arrow** at the top puts the app away and the music plays on; the **x** stops it and closes the app.
 - Leave the page alone for 30 seconds and a cat comes by.
