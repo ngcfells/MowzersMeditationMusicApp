@@ -5,7 +5,7 @@ sudden sounds.
 
 ## [Download the app](https://github.com/ngcfells/MowzersMeditationMusicApp/releases/latest/download/MowzersMeditationMusic.apk)
 
-About 350 MB, so Wi-Fi is best. You need Android 9 or newer. No account, no ads. The music is in the app, so it plays without internet.
+A small download, about 4 MB. You need Android 9 or newer. No account, no ads. In the app, listen to the tracks and download the ones that you want, or all of them (350 MB, so Wi-Fi is best). Downloaded tracks play without internet.
 
 **To install:**
 
@@ -18,6 +18,7 @@ Settings > Apps > Mowzer’s Meditation Music > Battery and choose **Unrestricte
 
 ## How it works
 
+- Under **More music** are the tracks that are not on your phone yet. Tap one to listen to it, and tap its arrow to download it. **Download all** gets the rest.
 - Tap a track to play or pause it. After the last track, the list starts again.
 - Drag the dots on the left to change the order.
 - **− 1 +** is how many times a track plays before the next one.
