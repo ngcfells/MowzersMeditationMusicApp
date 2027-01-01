@@ -23,7 +23,7 @@ Settings > Apps > Mowzer’s Meditation Music > Battery and choose **Unrestricte
 - Tap a track to play or pause it. After the last track, the list starts again.
 - Drag the dots on the left to change the order.
 - **− 1 +** is how many times a track plays before the next one.
-- Uncheck a track to leave it out. Hold the small **x** beside the checkbox for 2 seconds to take a track off your phone. The app asks first, and at least one track always stays; you can download it again.
+- Uncheck a track to leave it out. Press and **hold a track** for 2 seconds to take it off your phone. The app asks first, and at least one track always stays; you can download it again.
 - **Volume** at the top is for everything. The loudspeaker on a track makes that one softer or louder.
 - The music keeps playing with the screen off or in another app. The **arrow** at the top puts the app away and the music plays on; the **x** stops it and closes the app.
 - Leave the page alone for 30 seconds and a cat comes by.
