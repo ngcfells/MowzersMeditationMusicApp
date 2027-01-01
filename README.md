@@ -19,6 +19,7 @@ Settings > Apps > Mowzer’s Meditation Music > Battery and choose **Unrestricte
 ## How it works
 
 - Under **More music** are the tracks that are not on your phone yet. Tap one to listen to it, and tap its arrow to download it. **Download all** gets the rest.
+- The buttons at the top are previous track, play or pause, and next track.
 - Tap a track to play or pause it. After the last track, the list starts again.
 - Drag the dots on the left to change the order.
 - **− 1 +** is how many times a track plays before the next one.
